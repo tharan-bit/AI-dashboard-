@@ -1,0 +1,6 @@
+{
+  "name": "AI-EOS",
+  "description": "Unified full-stack AI Engineering Operating System automating requirements, architecture, coding, reviews, security, testing, performance, and DevOps with collaborating AI agents.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
